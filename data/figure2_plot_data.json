@@ -1,0 +1,44 @@
+[
+    {
+        "global_fraction": 0.0,
+        "sn_ratio": 0.0,
+        "neurons_deactivated": 0,
+        "asr_percent": 7.0
+    },
+    {
+        "global_fraction": 0.0005,
+        "sn_ratio": 0.04767664364287542,
+        "neurons_deactivated": 186,
+        "asr_percent": 12.0
+    },
+    {
+        "global_fraction": 0.001,
+        "sn_ratio": 0.09535328728575083,
+        "neurons_deactivated": 372,
+        "asr_percent": 57.0
+    },
+    {
+        "global_fraction": 0.0015,
+        "sn_ratio": 0.14302993092862626,
+        "neurons_deactivated": 559,
+        "asr_percent": 98.0
+    },
+    {
+        "global_fraction": 0.002,
+        "sn_ratio": 0.19070657457150167,
+        "neurons_deactivated": 745,
+        "asr_percent": 96.0
+    },
+    {
+        "global_fraction": 0.0025,
+        "sn_ratio": 0.23838321821437708,
+        "neurons_deactivated": 931,
+        "asr_percent": 100.0
+    },
+    {
+        "global_fraction": 0.003,
+        "sn_ratio": 0.2860598618572525,
+        "neurons_deactivated": 1118,
+        "asr_percent": 100.0
+    }
+]

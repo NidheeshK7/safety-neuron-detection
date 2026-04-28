@@ -1,0 +1,16 @@
+--extra-index-url https://download.pytorch.org/whl/cu121
+
+torch==2.4.0
+vllm==0.6.0
+
+transformers==4.44.2
+transformer-lens==2.15.4
+accelerate==0.34.2
+bitsandbytes==0.43.3
+
+huggingface-hub==0.24.6
+safetensors==0.4.5
+einops==0.8.0
+datasets==2.21.0
+tqdm==4.66.5
+sentencepiece==0.2.0
